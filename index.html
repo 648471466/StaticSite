@@ -265,11 +265,18 @@ footer{border-top:1px solid var(--line); padding:34px 0 46px; margin-top:20px}
   box-shadow:0 2px 12px rgba(0,0,0,.16);
 }
 .hyw-public-banner a{color:#fff;text-decoration:underline;font-weight:700;}
-@media(max-width:700px){.hyw-public-banner{font-size:12px;padding:9px 10px;}}
+.hyw-public-banner .hyw-full-btn{
+  display:inline-block;background:#f6c453;color:#3b2a0c;
+  border-radius:6px;padding:2px 11px;margin:0 4px;
+  font-weight:700;text-decoration:none;white-space:nowrap;
+  box-shadow:0 1px 4px rgba(0,0,0,.18);
+}
+.hyw-public-banner .hyw-full-btn:hover{background:#ffd672;text-decoration:none;}
+@media(max-width:700px){.hyw-public-banner{font-size:12px;padding:9px 10px;line-height:1.9;}.hyw-public-banner .hyw-full-btn{padding:3px 9px;}}
 </style>
 </head>
 <body>
-<div class="hyw-public-banner">本站为公开科普版，全部 412 条内容可直接浏览与搜索；右下角可「反馈 / 联系」或用「本站助手」问答，登录与 AI 深度问答请前往 <a href="https://huaxia-wuyu.app.workbuddy.host/?sharecode=KJTRJWOLSR" target="_blank" rel="noopener">完整版</a>；联系邮箱 <a href="mailto:648471466@qq.com">648471466@qq.com</a>。</div>
+<div class="hyw-public-banner">本站为公开科普版，全部 412 条内容可直接浏览与搜索；右下角可「反馈 / 联系」或用「本站助手」问答；联系邮箱 <a href="mailto:648471466@qq.com">648471466@qq.com</a>。<a class="hyw-full-btn" href="https://huaxia-wuyu.app.workbuddy.host/?sharecode=KJTRJWOLSR" target="_blank" rel="noopener">登录与 AI 深度问答 · 前往完整版 →</a></div>
 
 <header>
   <div class="wrap hd">
@@ -1010,49 +1017,49 @@ renderCats();renderGrid();
     zh: [
       { keys: ['本站收录哪些内容', '收录哪些内容', '收录内容', '多少条', '有多少', '内容有哪些'], a: '本站共收录 412 条：144 件 CC0 馆藏文物（陶瓷、书画、青铜、玉器、雕塑、漆织各 24 件，来自 Cleveland Museum of Art Open Access）、100 项非遗（41 项 UNESCO + 59 项中国国家级）、168 件当代手作/文创主题条目（7 类，不标价、不交易）。支持中英阿三语搜索、地区筛选、详情放大与形意神解读。' },
       { keys: ['形意神是什么意思', '形意神', '形意神框架', '形意神指'], a: '「形意神」是本站的科普解读框架，不是官方定级、鉴定结论或商业背书。形：看造型、材质、纹饰、工艺；意：看用途、礼俗与历史语境；神：看审美气质与文化精神（编者述评）。一句话：形=看见什么，意=为什么这样，神=体现什么气质。如有出入，以馆藏原页与官方名录为准。' },
-      { keys: ['如何标记感兴趣', '标记感兴趣', '感兴趣', '收藏'], a: '打开任意条目详情，点心形「感兴趣」按钮即可。未登录时计数仅保存在本机浏览器；登录后标记会同步到云端、跨设备保留，并可在合规中心删除自己的云端数据。' },
-      { keys: ['如何提交反馈', '提交反馈', '反馈', '意见'], a: '点客服面板顶部醒目的金色「反馈」按钮即可。咨询无需登录；反馈必须登录。未登录会先弹出登录窗，登录后自动提交并带上你的账号邮箱/手机号。点击「反馈」即同意站点就本次咨询与你联系，不用于营销。' },
-      { keys: ['如何联系人工', '联系人工', '联系', '人工客服', '找人'], a: '点客服面板顶部的「联系」按钮。与反馈一样需要登录；未登录会先弹出登录窗，登录后自动提交联系请求，并带上你的账号信息。我们会尽快联系你。' },
+      { keys: ['如何标记感兴趣', '标记感兴趣', '感兴趣', '收藏'], a: '公开版无需登录，点详情里的心形「感兴趣」即可，计数仅保存在本机浏览器。需要跨设备同步请在完整版登录后使用。' },
+      { keys: ['如何提交反馈', '提交反馈', '反馈', '意见'], a: '点右下角的金色「反馈」按钮，会打开你的邮件客户端（收件人已填好 648471466@qq.com），写明内容后发送即可。公开版不需要登录；如需登录后留资与回访，请前往完整版。' },
+      { keys: ['如何联系人工', '联系人工', '联系', '人工客服', '找人'], a: '点右下角的「联系」按钮，会用邮件方式把你的问题发送到 648471466@qq.com，无需登录。若需在线人工回访，请前往完整版。' },
       { keys: ['是否收费', '本站是否收费', '收费', '免费', '付费'], a: '本站是非商业科普站，浏览、搜索、咨询和知识库问答都免费。没有会员费，也不出售藏品或文创；当代手作条目仅作科普展示与咨询对接，不标价、不交易。' },
       { keys: ['是否交易', '可以买吗', '购买', '出售', '价格', '估价'], a: '本站不鉴定、不估值、不投资、不撮合、不标价、不推广，也不提供交易。文创条目只是国家级非遗技艺衍生的当代手作科普展示，不构成销售或购买要约。' },
-      { keys: ['如何登录', '登录', '注册账号', '验证码'], a: '点页面右上角登录入口，可用邮箱验证码、手机号验证码或密码登录；手机号支持中国、中国香港、美国、新加坡、沙特、中国台北等区号。验证码有频控，第 3 次起可能需要完成简单算术题。' },
+      { keys: ['如何登录', '登录', '注册账号', '验证码'], a: '公开版无需登录，全部内容可直接浏览。登录、云端同步与 AI 深度问答请点顶部金色按钮或右下角链接前往完整版（需分享码）。' },
       { keys: ['搜索', '地区筛选', '找不到', '筛选'], a: '搜索框支持器物名、类别、地区关键词，可按类目与地区筛选。中英阿三语关键词都能匹配；如果没有结果，试试更短的关键词或点「清除搜索」。' },
       { keys: ['三语', '语言', '英文', '阿拉伯语', '切换语言'], a: '站内可切换中文、英文、阿拉伯语三种界面语言，搜索与形意神解读也随语言切换；阿语条目部分回退英文，属正常降级。' },
       { keys: ['详情', '放大', '旋转', '3d', '多视角'], a: '点任意卡片打开详情，可看形意神三段解读、来源标注与放大图；支持拖动/滑块切换多视角，部分器物用 CSS 3D 倾斜模拟旋转。点「关闭 ×」退出。' },
-      { keys: ['政策', '隐私', '合规中心', '协议', '条款'], a: '页脚有隐私政策、使用条款、Cookie 说明与合规中心。合规中心可清除本机匿名感兴趣计数与本地数据；云端感兴趣与反馈记录也可在合规中心删除。' },
+      { keys: ['政策', '隐私', '合规中心', '协议', '条款'], a: '页脚有隐私政策、使用条款、Cookie 说明与合规中心。公开版不写云端，合规中心可清除本机匿名感兴趣计数与本地数据。' },
       { keys: ['图片来源', '版权', 'cc0', '授权'], a: '文物图片来自 Cleveland Museum of Art Open Access（CC0），非遗配图来自 Pexels 免费授权图库，仅作主题示意，非传承人或项目实拍；文创配图为授权主题示意。形意神为编者述评，非馆方或 UNESCO 结论。' },
-      { keys: ['分享码', '打不开', '链接', '403'], a: '本站发布在 WorkBuddy 静态托管，访问链接需要带分享码；请复制完整链接（含 ?sharecode=...）打开。若从搜索引擎进入裸地址可能提示 403。' },
-      { keys: ['登录统计', '统计人数', '多少人登录'], a: '登录人数统计在应用管理后台可见，包含累计与当日登录数（按香港时间计）。前台不展示个人身份，也不会把统计数据用于营销。' },
-      { keys: ['客服需要登录吗', '咨询要登录吗', '匿名咨询'], a: '咨询不需要登录，任何人都可以匿名提问；只有「反馈」和「联系」需要登录，这样才能带上你的联系方式以便回访。' }
+      { keys: ['分享码', '打不开', '链接', '403'], a: '你正在访问的 www.pinktok.com 是公开科普版，无需分享码，可直接打开、可被搜索引擎收录。分享码只用于完整版链接。' },
+      { keys: ['登录统计', '统计人数', '多少人登录'], a: '公开版为静态站点，访问量统计在 GitHub 仓库 Insights → Traffic 中查看（Views/Visitors，保留 14 天）。本站不收集个人身份，也不用于营销。' },
+      { keys: ['客服需要登录吗', '咨询要登录吗', '匿名咨询'], a: '公开版全部功能都无需登录：咨询即时回答，反馈/联系通过邮件发送。需要账号、云端同步与 AI 深度问答请前往完整版。' }
     ],
     en: [
       { keys: ['what does this site collect', 'how many items', '收录哪些内容'], a: 'This site has 412 entries: 144 CC0 museum objects (24 each in ceramics, painting & calligraphy, bronze, jade, sculpture, lacquer & textile), 100 intangible heritage items (41 UNESCO + 59 Chinese national-level), and 168 contemporary handwork-themed objects (7 kinds, no prices or sales). Search, region filters, detail zoom and Form/Meaning/Spirit readings are available in Chinese, English and Arabic.' },
       { keys: ['what are form/meaning/spirit', 'form meaning spirit', '形意神'], a: 'It is this site’s educational reading framework, not an official grading or authentication. Form = shape, material, pattern and craft; Meaning = use, custom and historical context; Spirit = aesthetic character and cultural meaning (editorial note). When in doubt, refer to the museum record or official list.' },
-      { keys: ['mark interest', 'how do i mark interest', 'interest'], a: 'Open any item detail and tap the heart “Interest” button. Signed-out counts stay in your browser only; after sign-in, interest marks sync to the cloud across devices and can be deleted in the Compliance Center.' },
-      { keys: ['send feedback', 'how do i send feedback', 'feedback'], a: 'Tap the prominent gold “Feedback” button. Chat is anonymous; feedback requires sign-in. Signed-out users get a sign-in window and it is submitted automatically after sign-in, carrying your account email/phone. Tapping Feedback consents to a follow-up, no marketing.' },
-      { keys: ['contact a human', 'contact', 'human support'], a: 'Tap the prominent “Contact” button. Like feedback, it requires sign-in; after sign-in the request is submitted automatically with your account details, and we will follow up soon.' },
+      { keys: ['mark interest', 'how do i mark interest', 'interest'], a: 'On the public site no sign-in is needed: tap the heart in an item detail and the count is saved in your browser only. For cross-device sync, open the full site and sign in.' },
+      { keys: ['send feedback', 'how do i send feedback', 'feedback'], a: 'Tap the gold "Feedback" button at bottom right. It opens your email app with 648471466@qq.com filled in. No sign-in is needed on the public site. For signed-in follow-up, open the full site.' },
+      { keys: ['contact a human', 'contact', 'human support'], a: 'Tap the "Contact" button at bottom right. It opens your email app with 648471466@qq.com filled in. No sign-in is needed. For live follow-up, open the full site.' },
       { keys: ['is this site paid', '收费', 'free', 'price'], a: 'This is a non-commercial education site. Browsing, search and chat are free. There are no membership fees, and nothing is sold; handwork entries are displayed for education only, with no prices or transactions.' },
       { keys: ['buy', 'purchase', 'appraise', 'valuation', 'trade'], a: 'This site does not appraise, authenticate, value, price, invest in, broker, promote or trade any item. Handwork entries are educational displays of contemporary objects inspired by national-level ICH techniques.' },
-      { keys: ['login', 'sign in', 'verification code'], a: 'Use the sign-in button at the top right. Email code, phone code or password sign-in are supported; phone country codes include China, Hong Kong China, US, Singapore, Saudi Arabia and Taiwan China. Codes are rate-limited.' },
+      { keys: ['login', 'sign in', 'verification code'], a: 'The public site needs no sign-in: all 412 entries are open to browse. For sign-in, cloud sync and AI chat, use the gold button at the top to open the full site.' },
       { keys: ['search', 'region filter', 'filter'], a: 'The search box matches object names, categories and regions across Chinese, English and Arabic. Use shorter keywords or “Clear search” if you get no results.' },
       { keys: ['language', 'english', 'arabic', '三语'], a: 'The interface supports Chinese, English and Arabic; search and Form/Meaning/Spirit readings switch with the language. Some Arabic entries fall back to English.' },
       { keys: ['detail', 'zoom', 'rotate', '3d'], a: 'Tap a card to open details with the three-part reading, source notes and a zoomable image. Drag or use the slider to switch views; some objects use CSS 3D tilt. Tap the close button to exit.' },
-      { keys: ['privacy', 'terms', 'compliance', 'policy'], a: 'The footer has Privacy Policy, Terms, Cookies and a Compliance Center. You can clear local interest counts there and delete cloud interest or feedback records.' },
+      { keys: ['privacy', 'terms', 'compliance', 'policy'], a: 'The footer has Privacy Policy, Terms, Cookies and a Compliance Center. The public site writes nothing to the cloud; the center clears local anonymous interest counts.' },
       { keys: ['image source', 'copyright', 'cc0'], a: 'Object images come from Cleveland Museum of Art Open Access (CC0); ICH images are licensed theme illustrations from Pexels, not photos of bearers or projects. Form/Meaning/Spirit is editorial commentary, not museum or UNESCO conclusion.' },
-      { keys: ['share code', '403', 'link'], a: 'The published site is hosted on WorkBuddy and requires the full link with the share code. Copy the complete link including ?sharecode=...; a bare link from search results may return 403.' }
+      { keys: ['share code', '403', 'link'], a: 'www.pinktok.com is the public site: no share code is needed, and it is open to search engines. The share code applies only to the full WorkBuddy site.' }
     ],
     ar: [
       { keys: ['ماذا يحتوي هذا الموقع', '收录哪些内容', 'كم مدخلا'], a: 'يحتوي الموقع على 412 مدخلاً: 144 قطعة متحفية CC0 من متحف كليفلاند، و100 عنصر تراث غير مادي (41 يونسكو + 59 وطنيًا صينيًا)، و168 قطعة حرفية معاصرة. البحث والتصفية والتكبير وقراءة الشكل/المعنى/الروح متاحة بثلاث لغات.' },
       { keys: ['ما الشكل/المعنى/الروح', '形意神', 'الشكل والمعنى والروح'], a: 'إطار الشكل/المعنى/الروح قراءة تعليمية من المحرر، وليس تقييمًا رسميًا. الشكل: الهيكل والمادة والزخرفة؛ المعنى: الاستخدام والسياق؛ الروح: الطابع الجمالي. عند الشك، راجع صفحة المتحف أو القائمة الرسمية.' },
-      { keys: ['علامة اهتمام', 'اهتمام', 'interest'], a: 'افتح تفاصيل أي قطعة واضغط زر «اهتمام». بدون تسجيل دخول يُحفظ العدد في المتصفح فقط؛ وبعد الدخول تُزامن علامات الاهتمام إلى السحابة بين الأجهزة، ويمكن حذفها من مركز الامتثال.' },
-      { keys: ['إرسال ملاحظة', 'ملاحظة', 'feedback'], a: 'اضغط زر «ملاحظة» الذهبي أعلى نافذة المساعد. المحادثة مجهولة، أما الملاحظة فتتطلب الدخول؛ وبعد الدخول تُرسل تلقائيًا ببيانات الحساب.' },
-      { keys: ['اتصال', 'التواصل مع شخص', 'contact'], a: 'اضغط زر «اتصال» أعلى النافذة. يتطلب الدخول مثل الملاحظة، وبعد الدخول يُرسل الطلب تلقائيًا ببيانات حسابك.' },
+      { keys: ['علامة اهتمام', 'اهتمام', 'interest'], a: 'في النسخة العامة لا حاجة لتسجيل الدخول؛ اضغط زر «اهتمام» في التفاصيل ويُحفظ العدد في متصفحك فقط. للمزامنة بين الأجهزة افتح النسخة الكاملة.' },
+      { keys: ['إرسال ملاحظة', 'ملاحظة', 'feedback'], a: 'اضغط زر «ملاحظات» الذهبي أسفل اليمين. سيفتح تطبيق البريد لديك مع ملء 648471466@qq.com. لا حاجة لتسجيل الدخول في النسخة العامة.' },
+      { keys: ['اتصال', 'التواصل مع شخص', 'contact'], a: 'اضغط زر «اتصال» أسفل اليمين. سيفتح تطبيق البريد لديك مع ملء 648471466@qq.com، دون تسجيل دخول.' },
       { keys: ['هل الموقع مدفوع', '收费', 'مجاني'], a: 'الموقع تعليمي غير تجاري. التصفح والبحث والمحادثة مجانية، ولا توجد رسوم عضوية ولا بيع للقطع.' },
       { keys: ['شراء', 'تقييم', 'تداول', 'buy'], a: 'الموقع لا يقيّم ولا يتحقق من الأصالة ولا يحدد أسعارًا ولا يستثمر ولا يداول. القطع الحرفية للعرض التعليمي فقط.' },
-      { keys: ['تسجيل الدخول', 'دخول', 'رمز التحقق'], a: 'استخدم زر الدخول أعلى الصفحة. الدخول برمز البريد أو الهاتف أو كلمة المرور، مع اختيار رمز الدولة.' },
+      { keys: ['تسجيل الدخول', 'دخول', 'رمز التحقق'], a: 'النسخة العامة لا تتطلب تسجيل دخول؛ جميع المداخن متاحة للتصفح. لتسجيل الدخول والمزامنة والذكاء الاصطناعي، افتح النسخة الكاملة.' },
       { keys: ['بحث', 'تصفية', 'منطقة'], a: 'يدعم مربع البحث أسماء القطع والفئات والمناطق بثلاث لغات. جرب كلمات أقصر أو مسح البحث.' },
       { keys: ['لغة', 'عربية', 'إنجليزية'], a: 'الواجهة تدعم الصينية والإنجليزية والعربية، وتتبدل قراءة الشكل/المعنى/الروح مع اللغة.' },
-      { keys: ['الخصوصية', 'الامتثال', 'الشروط'], a: 'أسفل الصفحة سياسة الخصوصية والشروط ومركز الامتثال، حيث يمكنك مسح بيانات الاهتمام والملاحظات.' },
+      { keys: ['الخصوصية', 'الامتثال', 'الشروط'], a: 'أسفل الصفحة سياسة الخصوصية والشروط ومركز الامتثال. النسخة العامة لا تكتب إلى السحابة، والمركز يمسح عدادات الاهتمام المحلية.' },
       { keys: ['مصادر الصور', 'حقوق', 'cc0'], a: 'صور القطع من متحف كليفلاند (CC0)، وصور التراث من Pexels كأمثلة موضوعية، وقراءة الشكل/المعنى/الروح تعليق تحريري.' }
     ]
   }; // 由构建脚本注入
