@@ -16,43 +16,47 @@ p,li{font-size:14px;color:#4a4236}small{color:var(--sub);font-size:12px}
 <div class="lang">中文</div>
 <h2>范围</h2>
 <p>本站为面向海外华人的非交易科普站，提供可选登录（邮箱或手机验证码）。不登录可浏览全部内容；本站不收集姓名、IP 或设备指纹，不进行画像或推荐。</p>
+<h2>匿名访客统计</h2>
+<p>公开版首页展示「今日访客」与「累计访客」两个匿名数字。计数仅记录一个不含身份的累计数值：每台设备每天最多计一次今日访客、首次访问计一次累计访客（通过浏览器 localStorage 去重）。计数由第三方匿名计数服务提供，不采集姓名、邮箱、手机号或设备指纹，不用于画像或推荐；即使计数服务不可用也不影响浏览，数字会显示为「—」。本页所述登录、云端数据、登录统计等功能仅存在于需要分享码的完整版，公开版不涉及。</p>
 <h2>账号信息</h2>
 <p>若你选择登录，平台会处理你提供的邮箱地址或手机号，用于发送验证码、识别账号与维持会话。本站不存储密码明文；密码由认证平台加密保管。</p>
 <h2>云端数据</h2>
 <p>登录后的「感兴趣」标记与用户反馈会存入云端数据库：感兴趣记录藏品 ID 与你的用户标识；反馈记录内容分类、正文、可选联系方式与显示名。这些数据仅你本人可读写，站点管理方为处理反馈可查看反馈内容。</p>
 <h2>后续联系</h2>
-<p>智能客服的咨询无需登录，登录与否都可使用；常见问题由内置知识库直接回答，复杂问题才调用模型。如需人工回访，请点面板顶部醒目的「反馈」或「联系」按钮——两者都必须先登录：已登录时直接取你的账号邮箱或手机号提交；未登录时会置顶弹出登录窗，登录成功后自动提交，并带上原问题摘要。点击任一按钮即表示你同意站点使用你的账号邮箱或手机号，就本次咨询与你联系（不用于营销），管理方会通过邮件收到回访通知。站点底部「合规中心 → 用户反馈」弹窗仍保留独立的同意勾选，未勾选不会写入。留资记录包含联系方式（邮箱或手机号）、语言、会话标识与问题摘要，存入云端留资表（support_leads），仅供站点管理方人工回访；不点击按钮或未勾选反馈弹窗同意项都不会写入。</p>
+<p>智能客服的咨询无需登录，登录与否都可使用；常见问题由内置知识库直接回答，复杂问题才调用模型。公开版如需人工回访，请点右下角「反馈」或「联系」按钮：这会打开你的邮件客户端，收件人已预填，无需登录，点击即通过邮件发送，不写入任何云端记录，也不用于营销。完整版（需分享码）的反馈需先登录：已登录直接取账号邮箱或手机号提交，未登录则登录成功后自动提交并带上原问题摘要，存入云端留资表（support_leads）供人工回访。</p>
 <h2>登录统计</h2>
 <p>同一浏览器每日首次登录会写入一条匿名事件，仅含用户标识与时间戳；刷新页面或会话恢复不会重复计入。后端只返回按用户去重的累计登录人数与今日登录人数（香港时间），不公开邮箱、手机号或任何个人标识。你可通过「删除我的云端数据」同时删除自己的登录记录，累计人数会相应减少。</p>
 <h2>本地存储</h2>
 <p>未登录时，语言、同意偏好与匿名感兴趣计数仅保存在你浏览器的 localStorage，仅含藏品 ID 与累计次数，不上传服务器、不含用户标识。清除浏览器数据即可删除。</p>
 <h2>智能客服</h2>
-<p>站内「智能客服」常见问题由内置知识库即时回答，复杂问题再调用 AI，不登录也能匿名咨询。你输入的问题在需要时会发送给托管平台的模型服务以生成回复；聊天中请勿输入邮箱、手机号或验证码。如需人工联系，请点面板顶部醒目的「反馈」或「联系」：两者均需登录，已登录直接取账号信息提交，未登录时先置顶弹出登录窗并在登录后自动提交。最近 6 轮问答与一个对话标识保存在你的浏览器 localStorage，用于上下文连贯，可通过合规中心「清除本地数据」删除。平台模型服务的数据处理遵循其自身隐私条款。</p>
+<p>站内「智能客服」常见问题由内置知识库即时回答，复杂问题再调用 AI，不登录也能匿名咨询。你输入的问题在需要时会发送给托管平台的模型服务以生成回复；聊天中请勿输入邮箱、手机号或验证码。公开版如需人工联系，请点右下角「反馈」或「联系」：通过邮件发送，无需登录，不写入云端。完整版的反馈/联系需先登录，登录后自动提交。最近 6 轮问答与一个对话标识保存在你的浏览器 localStorage，用于上下文连贯，可通过合规中心「清除本地数据」删除。平台模型服务的数据处理遵循其自身隐私条款。</p>
 <h2>外部链接</h2>
 <p>馆藏原页、UNESCO 与中国非遗网链接会跳转到第三方站点，其数据处理不受本站控制。图片已本地化托管，浏览本站时不会向图片 CDN 发出请求。</p>
 <h2>同意与撤回</h2>
 <p>可选同意可随时通过首页「合规中心 → 查看同意设置」撤回；撤回不影响继续浏览。</p>
 <h2>删除与联系</h2>
-<p>登录用户可通过首页「合规中心 → 删除我的云端数据」删除自己的感兴趣标记、反馈记录、后续联系留资与登录记录；也可退出登录后清除浏览器数据。人工联系请点智能客服面板顶部「联系」按钮。</p>
+<p>登录用户可通过首页「合规中心 → 删除我的云端数据」删除自己的感兴趣标记、反馈记录、后续联系留资与登录记录；也可退出登录后清除浏览器数据。公开版人工联系请点右下角「联系」按钮（邮件方式）；完整版请点智能客服面板顶部「联系」按钮。</p>
 <div class="lang">ENGLISH</div>
 <h2>Scope</h2>
 <p>Huaxia Wuyu is a non-commercial educational site for overseas Chinese audiences, with optional sign-in (email or SMS code). All content is available without an account. We do not collect names, IP addresses or device fingerprints, and do not profile users.</p>
+<h2>Anonymous visitor count</h2>
+<p>The public site shows two anonymous numbers: "Visitors today" and "Total visitors". The counter stores no identity: each device counts at most once per day for today and once ever for the total (deduplicated via browser localStorage). Counting is provided by a third-party anonymous counter service and collects no name, email, phone number or device fingerprint, and is not used for profiling. If the counter is unavailable, browsing is unaffected and the number shows "—". The sign-in, cloud data and sign-in statistics described on this page apply only to the full site (share code required), not to the public site.</p>
 <h2>Account information</h2>
 <p>If you choose to sign in, the platform processes the email address or phone number you provide to send verification codes, identify your account and maintain your session. Passwords are never stored in plain text; they are held encrypted by the authentication platform.</p>
 <h2>Cloud data</h2>
 <p>Once signed in, your interest marks and feedback are stored in a cloud database: interests contain item IDs and your user identifier; feedback contains category, body, optional contact and display name. Only you can read or write your own rows; the site operator can view feedback in order to respond.</p>
 <h2>Follow-up contact</h2>
-<p>AI support chat needs NO sign-in and works for everyone; common questions are answered instantly from the built-in knowledge base and only complex ones call the model. For a human follow-up, use the prominent 'Feedback' or 'Contact' button at the top of the support panel — both DO require sign-in: signed-in users submit directly using their account email or phone; signed-out users see a top-most sign-in window and it is submitted automatically after success with the original question summary. Tapping either button means you agree that the site may use your account email or phone to follow up (no marketing); the operator receives an email notification for manual follow-up. The 'User feedback' modal in the Compliance Center still has a separate consent checkbox — without ticking it nothing is written. A follow-up record contains the contact (email or phone), language, conversation ID and a short question summary, stored in the cloud lead table solely for manual follow-up by the site operator.</p>
+<p>AI support chat needs NO sign-in and works for everyone; common questions are answered instantly from the built-in knowledge base and only complex ones call the model. On the public site, for a human follow-up use the 'Feedback' or 'Contact' button at the bottom right: it opens your email app with the recipient filled in, requires NO sign-in, sends by email, writes nothing to the cloud and is not used for marketing. On the full site (share code required), feedback requires sign-in: signed-in users submit using their account email or phone; signed-out users are submitted automatically after signing in, stored in the cloud lead table for manual follow-up.</p>
 <h2>Sign-in statistics</h2>
 <p>The first sign-in of the day in a given browser writes one anonymous event containing only a user identifier and timestamp; page refreshes and session restore are not counted again. The backend returns only deduplicated totals and today's unique sign-ins (Hong Kong time); no email, phone number or other personal identifier is exposed. You can delete your own sign-in records via 'Delete my cloud data', which reduces the total accordingly.</p>
 <h2>Local storage</h2>
 <p>Without signing in, language, consent preferences and anonymous interest counts stay only in your browser's localStorage, containing item IDs and cumulative counts with no user identifier. Nothing is uploaded; clearing browser data removes them.</p>
 <h2>AI support</h2>
-<p>Common questions in the on-site support chat are answered instantly by the built-in knowledge base; complex ones call the AI model. Consultation is anonymous and needs no sign-in. When a model is needed, your question is sent to the hosting platform's model service to generate a reply; do not put email addresses, phone numbers or verification codes in the chat. For a manual follow-up, use the prominent 'Feedback' or 'Contact' button: both require sign-in — signed-in users submit directly, signed-out users see a top-most sign-in window and it submits automatically. Tapping either saves the contact and question summary as described above. The last six exchanges and a conversation ID are kept in your browser's localStorage for continuity and can be removed via Compliance → Clear local data. The platform's model service handles data under its own privacy terms.</p>
+<p>Common questions in the on-site support chat are answered instantly by the built-in knowledge base; complex ones call the AI model. Consultation is anonymous and needs no sign-in. When a model is needed, your question is sent to the hosting platform's model service to generate a reply; do not put email addresses, phone numbers or verification codes in the chat. On the public site, for a manual follow-up use the 'Feedback' or 'Contact' button at the bottom right: it sends by email with no sign-in and writes nothing to the cloud. On the full site, feedback/contact requires sign-in and submits automatically after signing in. Tapping either saves the contact and question summary as described above. The last six exchanges and a conversation ID are kept in your browser's localStorage for continuity and can be removed via Compliance → Clear local data. The platform's model service handles data under its own privacy terms.</p>
 <h2>External links</h2>
 <p>Museum, UNESCO and ICH China links lead to third-party sites whose data practices are outside our control. Images are hosted locally, so no image CDN requests are made while browsing.</p>
 <h2>Consent</h2>
 <p>Optional consent can be withdrawn anytime via Compliance → Consent settings on the home page, without affecting browsing.</p>
 <h2>Deletion & contact</h2>
-<p>Signed-in users can delete their cloud-stored interests, feedback, follow-up contact records and sign-in records via Compliance → Delete my cloud data on the home page. You may also sign out and clear browser data. Use the 'Contact' button at the top of the support panel for a human follow-up.</p>
+<p>Signed-in users can delete their cloud-stored interests, feedback, follow-up contact records and sign-in records via Compliance → Delete my cloud data on the home page. You may also sign out and clear browser data. On the public site use the 'Contact' button at the bottom right (by email); on the full site use the 'Contact' button at the top of the support panel.</p>
 <p><small>最后更新：2026-12-02 · Last updated: 2026-12-02</small></p></div></body></html>
