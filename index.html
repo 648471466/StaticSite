@@ -223,6 +223,9 @@ footer{border-top:1px solid var(--line); padding:34px 0 46px; margin-top:20px}
 
 @media(max-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}.cats{grid-template-columns:repeat(4,1fr)}.menu{display:none}}
 @media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.cats{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr}.hero-art{display:none}.gallery{grid-template-columns:1fr}.san-grid{grid-template-columns:1fr}.portal-grid{grid-template-columns:1fr}.search{display:none}.wrap{padding:0 18px}
+/* 放大查看时隐藏 banner 与悬浮客服，避免遮挡竖图与按钮栏 */
+body.zoom-open .hyw-public-banner,body.zoom-open #hywDock,body.zoom-open #hywChat{visibility:hidden!important}
+@media(max-width:700px){.zoom-stage{height:calc(100vh - 84px);padding-top:8px}.zoom-stage img{max-height:calc(100vh - 150px)}}
 /* 手机端：压缩顶栏，防止横向溢出 */
 .hd{gap:10px;height:60px}
 .logo small{display:none}
@@ -271,7 +274,7 @@ footer{border-top:1px solid var(--line); padding:34px 0 46px; margin-top:20px}
 .next-img{background:#4a3f33;color:#f3e8d0;border:1px solid #6b5b47;border-radius:5px;padding:5px 10px;font-size:12px;cursor:pointer}
 
 .zoom-btn{background:#9a7b45!important;color:#fff!important;border-color:#9a7b45!important}
-.zoom-mask{z-index:80;background:rgba(12,10,8,.94);flex-direction:column}
+.zoom-mask{z-index:10002;background:rgba(12,10,8,.94);flex-direction:column}
 .zoom-x{position:fixed;top:20px;right:28px;background:#d6b169;color:#1f1a12;border:2px solid #f4e3bb;border-radius:980px;padding:12px 22px;font-size:15px;font-weight:700;letter-spacing:.06em;line-height:1;z-index:9999;box-shadow:0 10px 30px rgba(0,0,0,.7),0 0 0 2px rgba(12,10,8,.5);cursor:pointer}
 .zoom-x:hover{background:#e8c983}
 .zoom-counter{position:absolute;top:24px;left:28px;color:#c9bca0;font-size:13px;letter-spacing:.5px;z-index:3}
@@ -981,9 +984,10 @@ function zoomSetSrc(){
 function openZoom(){
   if(!curImgs.length)return;
   zoomSetSrc();
+  document.body.classList.add('zoom-open');
   document.getElementById('zoomMask').classList.add('show');
 }
-function closeZoom(){document.getElementById('zoomMask').classList.remove('show');zoomReset()}
+function closeZoom(){document.getElementById('zoomMask').classList.remove('show');document.body.classList.remove('zoom-open');zoomReset()}
 function zoomNav(d){showView(imgIdx+d);zoomSetSrc()}
 (function(){
   const st=document.getElementById('zoomStage'); if(!st)return;
