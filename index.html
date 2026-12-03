@@ -882,6 +882,7 @@ function setLang(l){
   const sw=document.getElementById('langSwitch');
   if(sw)sw.querySelectorAll('[data-lang]').forEach(x=>x.classList.toggle('active',x.dataset.lang===lang));
   document.documentElement.lang=(lang==='zh'?'zh-CN':lang);
+  document.documentElement.dir=(lang==='ar'?'rtl':'ltr');
   document.querySelectorAll('[data-i]').forEach(el=>el.innerHTML=t(el.dataset.i));
   const ph=document.querySelector('[data-ph]'); if(ph)ph.placeholder=t('search');
   const cb=document.getElementById('searchClear'); if(cb)cb.title=t('clearSearch');
